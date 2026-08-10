@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Portal — Apex ICT Academy</title>
+    
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+    <link rel="stylesheet" href="teacher.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <header class="dash-header">
+        <div class="apex-logo header-logo">
+            <div class="apex-logo-badge" style="background:linear-gradient(135deg,#7C6FFF,#5B52CC);border-color:#7C6FFF;">
+                <span class="apex-logo-badge-icon" style="color:#fff;"><i class="fa-solid fa-chalkboard-user"></i></span>
+            </div>
+            <div class="apex-logo-name">
+                <span class="apex-logo-primary">APEX ICT</span>
+                <span class="apex-logo-sub">Teacher Portal</span>
+            </div>
+        </div>
+        <div class="header-actions" style="margin-left: auto;">
+            <button class="icon-btn" id="btnThemeToggle" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+            <button class="icon-btn" id="btnSoundToggle" title="Toggle Sound"><i class="fa-solid fa-volume-high"></i></button>
+            <button class="btn btn-sm btn-outline-danger" id="btnLogout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+    </header>
+
+    <div class="dash-layout">
+        <aside class="dash-sidebar">
+            <nav class="sidebar-nav stagger-children">
+                <a href="#dashboard" class="nav-item active" data-tab="dashboard"><i class="fa-solid fa-house"></i> <span>Dashboard & Overview</span></a>
+                <a href="#sessions" class="nav-item" data-tab="sessions"><i class="fa-solid fa-calendar-check"></i> <span>My 1-on-1 Sessions</span></a>
+                <a href="#chat" class="nav-item" data-tab="chat"><i class="fa-solid fa-comments"></i> <span>Chats</span></a>
+                <a href="#live" class="nav-item" data-tab="live"><i class="fa-solid fa-video"></i> <span>Live Zoom Classes</span></a>
+                <a href="#modules" class="nav-item" data-tab="modules"><i class="fa-solid fa-layer-group"></i> <span>My Modules</span></a>
+                <a href="#recordings" class="nav-item" data-tab="recordings"><i class="fa-solid fa-circle-play"></i> <span>My Recordings</span></a>
+                <a href="#materials" class="nav-item" data-tab="materials"><i class="fa-solid fa-book-open"></i> <span>Study Materials & Tutes</span></a>
+                <a href="#announcements" class="nav-item" data-tab="announcements"><i class="fa-solid fa-bullhorn"></i> <span>Class Noticeboard</span></a>
+                <a href="#profile" class="nav-item" data-tab="profile"><i class="fa-solid fa-user-tie"></i> <span>My Profile & Preview</span></a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="sidebar-user">
+                    <div class="user-avatar" id="sidebarAvatar" style="background:linear-gradient(135deg,#7C6FFF,#5B52CC);color:#fff;font-weight:700;">T</div>
+                    <div class="user-info" style="overflow:hidden;">
+                        <div class="user-name font-bold truncate" id="sidebarName">Teacher Name</div>
+                        <div class="user-level text-muted text-xs">Instructor Account</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="dash-content">
+            <div id="panel-dashboard" class="tab-content-panel active"></div>
+            <div id="panel-sessions" class="tab-content-panel"></div>
+            <div id="panel-chat" class="tab-content-panel"></div>
+            <div id="panel-live" class="tab-content-panel"></div>
+            <div id="panel-modules" class="tab-content-panel"></div>
+            <div id="panel-recordings" class="tab-content-panel"></div>
+            <div id="panel-materials" class="tab-content-panel"></div>
+            <div id="panel-announcements" class="tab-content-panel"></div>
+            <div id="panel-profile" class="tab-content-panel"></div>
+        </main>
+    </div>
+
+    <div id="teacher-modal-root"></div>
+
+    <!-- Core Scripts -->
+    <script src="../js/animations.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/db.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/router.js"></script>
+    <script src="../js/audio.js"></script>
+    <script src="../js/ui-utils.js"></script>
+
+    <!-- Teacher Modules -->
+    <script src="modules/tab-dashboard.js"></script>
+    <script src="modules/tab-sessions.js"></script>
+    <script src="modules/tab-chat.js"></script>
+    <script src="modules/tab-live.js"></script>
+    <script src="modules/tab-modules.js"></script>
+    <script src="modules/tab-recordings.js"></script>
+    <script src="modules/tab-materials.js"></script>
+    <script src="modules/tab-announcements.js"></script>
+    <script src="modules/tab-profile.js"></script>
+
+    <!-- Initializer -->
+    <script src="teacher.js"></script>
+</body>
+</html>
